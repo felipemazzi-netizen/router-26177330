@@ -4,6 +4,7 @@ import Navbar from './components/Navbar.jsx';
 import Cadastro from './pages/Cadastro.jsx';
 import Home from './pages/Home.jsx';
 import NotFound from './pages/NotFound.jsx';
+import Visualizacao from './pages/Visualizacao.jsx';
 import { initialRecords, nome, title } from './parameters.js';
 
 export default function App() {
@@ -20,7 +21,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home title={title} name={nome} count={records.length} />} />
           <Route path="/itens/novo" element={<Cadastro adicionarRegistro={adicionarRegistro} />} />
-          <Route path="/itens" element={<h1>Itens cadastrados</h1>} />
+          <Route path="/itens" element={<Visualizacao title={title} records={records} />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
