@@ -21,8 +21,13 @@ npm test
 npm run build
 ```
 
-Rotas: `/`, `/itens/novo`, `/itens` e `*`.
+Rotas: `/`, `/itens/novo`, `/itens`, `/itens/:id` e `*`.
 
 O formulário normaliza a descrição e envia o registro ao App pela função recebida via prop. O App atualiza o array, e a visualização recebe o array atualizado. A soma é numérica, conforme C5, e combina valores com unidades diferentes.
 
-Opcionais realizados: nenhum.
+## Opcionais realizados
+
+- **O2 — Detalhes.** Selecione a descrição na tabela para abrir `/itens/:id`.
+- **O3 — Remoção.** Use o botão Remover na linha do item e confirme.
+- **O5 — Busca.** Digite parte da descrição para filtrar a tabela. A soma acompanha os itens exibidos.
+- **O6 — Persistência.** Os cadastros e as remoções permanecem após recarregar no mesmo navegador e endereço, usando `localStorage`.

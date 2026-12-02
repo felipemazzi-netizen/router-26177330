@@ -33,3 +33,9 @@ table{width:100%;min-width:34rem;border-collapse:collapse}
 th,td{border-bottom:1px solid #e1e5ed;padding:.65rem .8rem;text-align:left;overflow-wrap:anywhere}
 tfoot{font-weight:700;background:#f4edf2}
 .quantity{text-align:right;font-variant-numeric:tabular-nums}
+
+.item-search{max-width:27rem;margin-block-end:1rem}
+.remove-item{background:white;color:#842545;border:1px solid currentColor;border-radius:.3rem;padding:.35rem .6rem;font:inherit;cursor:pointer}
+.remove-item:hover{background:#f4edf2}
+dt{font-weight:650}
+dd{margin:0 0 .65rem;overflow-wrap:anywhere}

@@ -12,3 +12,12 @@ export function normalizeRecord(fields) {
 export function orderRecords(records) {
   return [...records].sort((left, right) => right.quantity - left.quantity);
 }
+
+function normalizeSearch(value) {
+  return value.normalize('NFD').replace(/\p{M}/gu, '').toLocaleLowerCase('pt-BR');
+}
+
+export function filterRecords(records, query) {
+  const term = normalizeSearch(query.trim());
+  return records.filter((record) => normalizeSearch(record.description).includes(term));
+}
