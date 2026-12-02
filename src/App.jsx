@@ -5,7 +5,7 @@ import Cadastro from './pages/Cadastro.jsx';
 import Home from './pages/Home.jsx';
 import NotFound from './pages/NotFound.jsx';
 import Visualizacao from './pages/Visualizacao.jsx';
-import { initialRecords, nome, title } from './parameters.js';
+import { initialRecords, nome, ra, title } from './parameters.js';
 
 export default function App() {
   const [records, setRecords] = useState(initialRecords);
@@ -25,6 +25,7 @@ export default function App() {
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
+      <footer>{nome} · RA {ra}</footer>
     </>
   );
 }
