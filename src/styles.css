@@ -1,0 +1,35 @@
+*{box-sizing:border-box}
+:root{font:16px/1.55 system-ui,sans-serif;color:#17202c;background:#f3f5f9;--accent:#24467e}
+body{margin:0}
+main{width:min(100% - 2rem,55rem);margin:2.5rem auto}
+header,footer{padding:1rem max(1rem,calc((100% - 55rem)/2));background:var(--accent);color:white}
+header nav{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+header strong{margin-inline-end:auto}
+header a,nav button{color:white;background:transparent;border:1px solid transparent;border-radius:.3rem;padding:.5rem .7rem;text-decoration:none;font:inherit;cursor:pointer}
+header a.active,nav button.active{border-color:currentColor;background:#ffffff22;text-decoration:underline}
+h1,h2,p{margin-top:0}
+h1{font-size:clamp(1.6rem,4.5vw,2.35rem);line-height:1.15}
+h2{font-size:1.25rem}
+section{background:white;border:1px solid #dce1e9;border-radius:.6rem;padding:clamp(1rem,4vw,1.5rem);margin-block:1rem}
+form{display:grid;gap:.9rem}
+label{display:grid;gap:.3rem;font-weight:600}
+input,select,textarea{width:100%;padding:.55rem .65rem;border:1px solid #727d8d;border-radius:.3rem;background:white;color:inherit;font:inherit}
+textarea{min-height:6rem;resize:vertical}
+form button{justify-self:start;padding:.6rem 1rem;border:0;border-radius:.35rem;background:var(--accent);color:white;font:inherit;font-weight:650;cursor:pointer}
+form button:disabled{opacity:.65;cursor:wait}
+:focus-visible{outline:3px solid #395acf;outline-offset:3px}
+.notice{color:#a42222;margin:0}
+ul.records{padding:0;margin:0;list-style:none}
+.records li + li{border-top:1px solid #e1e5ed}
+.records li{padding:.75rem 0;overflow-wrap:anywhere}
+a{color:var(--accent)}
+
+:root{--cor-principal:hsl(330, 60%, 35%);--accent:var(--cor-principal)}
+html,body,#root{min-height:100vh}
+#root{display:flex;flex-direction:column}
+main{flex:1}
+.table-wrap{overflow-x:auto}
+table{width:100%;min-width:34rem;border-collapse:collapse}
+th,td{border-bottom:1px solid #e1e5ed;padding:.65rem .8rem;text-align:left;overflow-wrap:anywhere}
+tfoot{font-weight:700;background:#f4edf2}
+.quantity{text-align:right;font-variant-numeric:tabular-nums}
